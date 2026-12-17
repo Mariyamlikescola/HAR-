@@ -24,7 +24,7 @@ The project uses WISDM activity data and additional sensor recordings.
 ## Project Notebook
 The main implementation and model comparison can be found in:
 
-`HAR_Four_Models.ipynb`
+`P03_HAR_Four_Models.ipynb`
 
 ## Results
 The notebook evaluates the models using performance metrics, confusion matrices and activity predictions.
